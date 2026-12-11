@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+churn.csv
+clean_churn.csv
+WA_Fn-Use-C_-Telco-Customer-Churn.csv
+
+test_insert.py
