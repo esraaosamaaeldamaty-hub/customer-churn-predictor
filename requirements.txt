@@ -1,4 +1,6 @@
+streamlit
 pandas
 scikit-learn
-streamlit
 joblib
+python-dotenv==1.0.1
+supabase
